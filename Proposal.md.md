@@ -1,7 +1,7 @@
-##Name
+## Name
 Andrew Nelson, Michael GRiffith
 
-##Email
+## Email
 andrew2nelson@gmail.com  mgriff09@calpoly.edu
 
 ##Synopsis
