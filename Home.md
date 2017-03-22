@@ -17,17 +17,37 @@ Importing from Opengl obj files: https://www.youtube.com/watch?v=THJvWkMDgTo
 Teapot loaded into blender
 ![]( http://i.imgur.com/9V6zHNM.png)
 
+
+
+
+
 Teapot scene exported into an obj file
 ![](http://i.imgur.com/MNqQJgb.png)
+
+
+
+
 
 Using our tool to convert teapot into a json file
 ![](http://i.imgur.com/mCHPbfn.png)
 
+
+
+
+
 Incorporating teapot into our scene
 ![](http://i.imgur.com/9V6zHNM.png)
 
+
+
+
+
 Teapot in our scene
 ![](http://i.imgur.com/Ept1jVv.png)
+
+
+
+
 
 Teapot in our scene
 ![](http://i.imgur.com/Rywojhh.png)
